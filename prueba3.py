@@ -1,2 +1,2 @@
-print("Hola Mundo Maravilloso")
+print("Hola Mundo Magico")
 
